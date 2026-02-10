@@ -1,0 +1,29 @@
+pandas
+openai
+python-dotenv
+langchain
+opencv-python
+numpy
+requests
+
+# LangChain integrations
+langchain-community==0.3.0
+langchain-ollama==0.2.0
+langchain-huggingface  # For Hugging Face Inference API embeddings
+langchain-pinecone     # For Pinecone vector store
+
+# PDF Processing
+pypdf                 # For PDF document parsing with LangChain
+
+# Hugging Face (API only - lightweight)
+huggingface-hub       # For API access to HF models
+
+# Pinecone
+pinecone-client       # Pinecone vector database client
+
+# Web framework
+flask
+flask-cors
+
+# Development
+ipykernel
