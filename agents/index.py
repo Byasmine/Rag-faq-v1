@@ -15,7 +15,7 @@ client = OpenAI(
     api_key=groq_api_key,
     base_url="https://api.groq.com/openai/v1",
 )
-model = "mixtral-8x7b-32768"  # Use a valid GROQ model
+model = "openai/gpt-oss-20b"  # Use a valid GROQ model
 
 messages = [
     {"role": "system", "content": SYSTEM_PROMPT},
