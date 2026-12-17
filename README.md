@@ -1,4 +1,4 @@
-# 🤖 AI Chat Assistant with RAG
+# AI Chat Assistant with RAG
 
 <div align="center">
 
@@ -17,23 +17,23 @@
 
 ---
 
-## 📋 Overview
+## Overview
 
 AI Chat Assistant is a production-ready chatbot application that combines the power of OpenAI's GPT models with a vector database-backed RAG system. It extracts information from PDF documents, stores them as embeddings in a PostgreSQL database with pgvector/TimescaleDB, and retrieves relevant context to provide accurate, contextual responses.
 
-### ✨ Key Features
+### Key Features
 
-- 🧠 **Intelligent Conversations** - Context-aware responses using GPT-4o-mini
-- 📚 **Document Understanding** - Extracts and processes PDF documents using Gemini Vision OCR
-- 🔍 **Semantic Search** - Vector similarity search for relevant context retrieval
-- 💾 **Persistent Memory** - Conversation history maintained across interactions
-- 🎨 **Beautiful UI** - Modern, dark-themed interface inspired by shadcn/ui
-- ⚡ **Fast & Efficient** - Optimized chunk sizes and embedding strategies
-- 🔒 **Secure** - Environment-based configuration and secure API handling
+- **Intelligent Conversations** - Context-aware responses using GPT-4o-mini
+- **Document Understanding** - Extracts and processes PDF documents using Gemini Vision OCR
+- **Semantic Search** - Vector similarity search for relevant context retrieval
+- **Persistent Memory** - Conversation history maintained across interactions
+- **Beautiful UI** - Modern, dark-themed interface inspired by shadcn/ui
+- **Fast & Efficient** - Optimized chunk sizes and embedding strategies
+- **Secure** - Environment-based configuration and secure API handling
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────┐
@@ -60,7 +60,7 @@ AI Chat Assistant is a production-ready chatbot application that combines the po
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Backend
 - **Flask** - Lightweight web framework
@@ -81,7 +81,7 @@ AI Chat Assistant is a production-ready chatbot application that combines the po
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -172,7 +172,7 @@ The application will be available at `http://localhost:8080`
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 full-agents-rag/
@@ -198,7 +198,7 @@ full-agents-rag/
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 ### Chunk Size Optimization
 
@@ -234,7 +234,7 @@ model = "gpt-4o"  # More capable, higher cost
 
 ---
 
-## 🔌 API Reference
+## API Reference
 
 ### POST `/api/agents/conversation`
 
@@ -267,25 +267,9 @@ Send a message to the AI assistant.
 
 ---
 
-## 🎨 UI Features
-
-### Design System
-- **Color Scheme**: Black and Stone (inspired by shadcn/ui)
-- **Typography**: System fonts with optimized readability
-- **Animations**: Smooth transitions and loading states
-- **Responsive**: Works on desktop, tablet, and mobile
-
-### User Experience
-- ✅ Real-time typing indicators
-- ✅ Smooth message animations
-- ✅ Auto-scrolling to latest message
-- ✅ Error handling with user-friendly messages
-- ✅ Keyboard shortcuts (Enter to send)
-- ✅ Disabled state during API calls
-
 ---
 
-## 📊 How RAG Works
+## How RAG Works
 
 1. **Document Ingestion**
    - PDFs are converted to images
@@ -308,7 +292,7 @@ Send a message to the AI assistant.
 
 ---
 
-## 🔧 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues
 
@@ -330,7 +314,7 @@ Send a message to the AI assistant.
 
 ---
 
-## 🚢 Deployment
+## Deployment
 
 ### Railway
 
@@ -355,7 +339,7 @@ CMD ["python", "server.py"]
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
@@ -367,13 +351,13 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 
-## 📝 License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - [OpenAI](https://openai.com/) for GPT and embedding models
 - [Google Gemini](https://deepmind.google/technologies/gemini/) for Vision OCR
@@ -383,14 +367,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-## 📧 Contact & Support
-
-For questions, issues, or suggestions:
-- 🐛 Report bugs via [Issues](../../issues)
-- 💡 Request features via [Discussions](../../discussions)
-- 📧 Email: your-email@example.com
-
----
 
 <div align="center">
 
